@@ -1,0 +1,10 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Serverless backend for student form email submission",
+  "type": "module",
+  "dependencies": {
+    "nodemailer": "^7.0.9",
+    "dotenv": "^17.2.3"
+  }
+}
